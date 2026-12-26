@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Tatay Confeitaria | Doces gourmet em Macapá</title>
+<meta name="description" content="Brownie, bolo piscina, quiche, cones e copos de morango da Tatay, no Centro de Macapá. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--vinho:#4a1626;--vinho2:#6b2238;--rosa:#efb8c4;--salvia:#8aa383;--salviaE:#3f5a3b;--creme:#fbf1ea;--tx:#2a1119;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 'Hanken Grotesk',sans-serif;color:var(--tx);background:var(--creme);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Italiana',serif;font-weight:400;line-height:1.02}
+a{color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 var(--m)}
+section{padding:72px 0}
+.lab{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--vinho2)}
+.esc .lab{color:var(--rosa)}
+.bt{display:inline-block;padding:15px 26px;background:var(--rosa);color:var(--vinho);font-weight:700;text-decoration:none;border-radius:4px;border:0}
+.bt.v{background:var(--vinho);color:var(--creme)}
+.bt.o{background:transparent;color:var(--creme);border:1px solid var(--rosa)}
+nav{position:sticky;top:0;z-index:20;background:var(--vinho);color:var(--creme)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav b{font:400 26px 'Italiana',serif;letter-spacing:.14em}
+nav a.bt{padding:9px 16px;font-size:14px}
+.esc{background:var(--vinho);color:var(--creme)}
+.hero{padding:0}
+.hero .pic{aspect-ratio:4/5;overflow:hidden}
+.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero .tx{padding:40px var(--m) 56px}
+.hero h1{font-size:clamp(46px,13vw,92px);margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--rosa)}
+.hero p{color:#ecd5da;max-width:34ch;margin-bottom:28px}
+.hero .bs{display:flex;gap:12px;flex-wrap:wrap}
+.faixa{background:var(--rosa);color:var(--vinho);padding:22px 0}
+.faixa .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.faixa b{font:400 34px 'Italiana',serif;margin-right:8px}
+.faixa span{font-size:15px;font-weight:500}
+.vit h2,.loja h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(38px,10vw,64px);margin:12px 0 14px}
+.vit .intro{max-width:46ch;margin-bottom:36px}
+.grid{display:grid;gap:30px}
+.it{background:#fff;border:1px solid #ead7d0;min-width:0}
+.it .pic{aspect-ratio:1/1;overflow:hidden;background:#eee}
+.it .pic img{width:100%;height:100%;object-fit:cover}
+.it .tx{padding:24px 22px 28px}
+.it .n{font:400 20px 'Italiana',serif;color:var(--vinho2)}
+.it h3{font-size:34px;margin:4px 0 10px}
+.it p{margin-bottom:20px;color:#5a3e46}
+.lk{display:inline-block;color:var(--vinho);font-weight:700;border-bottom:2px solid var(--rosa);padding:4px 0;text-decoration:none}
+.loja .pic{aspect-ratio:4/3;overflow:hidden}
+.loja .pic img{width:100%;height:100%;object-fit:cover}
+.loja .g2{display:grid;gap:30px}
+.loja p{color:#ecd5da;max-width:42ch}
+.frase{background:var(--salviaE);color:var(--creme);text-align:center;padding:80px 0}
+.frase p{font:400 clamp(32px,8.4vw,60px)/1.1 'Italiana',serif;max-width:20ch;margin:0 auto}
+.gal .gg{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.gal .gg div{overflow:hidden;aspect-ratio:1/1}
+.gal .gg div:nth-child(1),.gal .gg div:nth-child(4){grid-row:span 1}
+.gal .gg div:nth-child(3){grid-column:1/-1;aspect-ratio:16/9}
+.gal img{width:100%;height:100%;object-fit:cover}
+.dep blockquote{background:var(--vinho2);color:var(--creme);padding:34px 26px;margin-top:26px}
+.dep q{font:400 24px/1.35 'Italiana',serif;quotes:none;display:block}
+.dep cite{display:block;margin-top:18px;font-style:normal;font-size:14px;color:var(--rosa)}
+.dep .st{color:var(--rosa);letter-spacing:.2em;margin-bottom:10px}
+.ped form{margin-top:26px;background:#fff;border:1px solid #ead7d0;padding:28px 22px}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:20px}
+.ped legend{font:400 28px 'Italiana',serif;margin-bottom:12px}
+.ped label{display:block}
+.ped fieldset label{border:1px solid #d9c2bb;padding:13px 16px;border-radius:4px;cursor:pointer;color:var(--tx)}
+.ped fieldset label input{margin-right:10px;accent-color:var(--vinho)}
+.ped fieldset label:has(input[type=checkbox]:checked){background:var(--vinho);color:var(--creme);border-color:var(--vinho)}
+.ped label:has(:focus-visible){outline:3px solid var(--salvia);outline-offset:2px}
+.ped input[type=text]{width:100%;padding:13px 14px;border:1px solid #d9c2bb;border-radius:4px;font:inherit;margin:8px 0 18px}
+.ped [data-msg]{background:var(--creme);padding:14px 16px;border-left:4px solid var(--rosa);margin-bottom:20px;font-size:15px}
+.ped .bt{display:block;text-align:center}
+.duv details{border-bottom:1px solid #d9c2bb;padding:18px 0}
+.duv summary{font:400 25px 'Italiana',serif;cursor:pointer;list-style:none}
+.duv summary::-webkit-details-marker{display:none}
+.duv details p{margin-top:10px;color:#5a3e46;max-width:56ch}
+.hor .hr{display:grid;gap:0;margin:22px 0 28px;max-width:420px}
+.hor .hr div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #6b3a49;color:#ecd5da}
+.hor address{font-style:normal;color:#ecd5da;margin-bottom:24px}
+footer{background:#2f0d18;color:#d9b9c0;text-align:center;padding:34px 20px 120px;font-size:14px}
+.fix{position:fixed;left:16px;right:16px;bottom:14px;z-index:30;transform:translateY(170%);transition:transform .35s;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.fix.on{transform:none}
+@media(min-width:820px){
+ :root{--m:40px}
+ body{font-size:18px}
+ .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:calc(100vh - 60px);max-height:900px}
+ .hero .pic{order:2;aspect-ratio:auto;height:100%}
+ .hero .tx{display:flex;flex-direction:column;justify-content:center;padding:60px max(40px,calc((100vw - 1180px)/2)) 60px max(40px,calc((100vw - 1180px)/2))}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .loja .g2{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:60px}
+ .gal .gg{grid-template-columns:repeat(4,1fr)}
+ .gal .gg div:nth-child(3){grid-column:span 2;aspect-ratio:auto}
+ .gal .gg div{aspect-ratio:auto;height:340px}
+ .ped .g2,.hor .g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}
+ .fix{display:none}
+}
+@media(prefers-reduced-motion:reduce){.fix{transition:none}}
+</style></head><body>
+<nav><div class="w"><b>TATAY</b><a data-btn data-botao-topo class="bt" href="https://wa.me/5596981454045?text=Oi%2C%20Tatay%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></div></nav>
+
+<header class="hero esc">
+ <div class="pic"><img src="img/hero.jpg" alt="Brownie recheado sobre suporte de bambu" fetchpriority="high"></div>
+ <div class="tx">
+  <span class="lab" data-abre="0">Doces gourmet · Centro, Macapá</span>
+  <h1 data-abre="1">Doce de <em>confeitaria</em>, do jeito Tatay.</h1>
+  <p data-abre="2">Brownie, bolo piscina, quiche, cones e copos de morango. Escolha e peça pelo WhatsApp.</p>
+  <div class="bs" data-cta-topo data-abre="3"><a data-btn class="bt" href="https://wa.me/5596981454045?text=Oi%2C%20Tatay%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="bt o" href="#vitrine">Ver os doces</a></div>
+ </div>
+</header>
+
+<div class="faixa"><div class="w"><div><b>4,6</b><span>nota no Google</span></div><span>341 avaliações</span><span>Av. Mendonça Furtado, 1067 · Centro</span></div></div>
+
+<section class="vit" id="vitrine"><div class="w">
+ <span class="lab">A vitrine</span>
+ <h2>O que sai da cozinha</h2>
+ <p class="intro">Toque em “Pedir este” e a mensagem já vai pronta para o WhatsApp da Tatay. Os valores a gente passa na conversa.</p>
+ <div class="grid">
+<article class="it" data-entra="foto"><div class="pic"><img src="img/brownie.jpg" alt="Brownie recheado" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Brownie recheado</h3><p>Casquinha craquelada por fora e recheio cremoso no meio, servido sobre um suporte de bambu.</p><a data-btn class="lk" href="https://wa.me/5596981454045?text=Oi%2C%20Tatay%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Brownie%20recheado.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/morango.jpg" alt="Copo de morango" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Copo de morango</h3><p>Copo com morangos, creme e lascas crocantes de massa folhada por cima.</p><a data-btn class="lk" href="https://wa.me/5596981454045?text=Oi%2C%20Tatay%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Copo%20de%20morango.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolo Piscina de Morango" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Bolo Piscina de Morango</h3><p>Massa branca, doce artesanal de morango e brigadeiro cremoso de leite Ninho, com morangos frescos. Serve de 10 a 13 fatias (19 cm).</p><a data-btn class="lk" href="https://wa.me/5596981454045?text=Oi%2C%20Tatay%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolo%20Piscina%20de%20Morango.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/quiche.jpg" alt="Quiche" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Quiche</h3><p>Quiche de borda canelada e queijo dourado por cima, na bandeja com a marca Tatay.</p><a data-btn class="lk" href="https://wa.me/5596981454045?text=Oi%2C%20Tatay%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Quiche.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/cones.jpg" alt="Cones de doce" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Cones de doce</h3><p>Cones na embalagem floral da Tatay, bonitos para presentear.</p><a data-btn class="lk" href="https://wa.me/5596981454045?text=Oi%2C%20Tatay%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Cones%20de%20doce.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/pacotes.jpg" alt="Pacotes gourmet" loading="lazy"></div><div class="tx"><span class="n">06</span><h3>Pacotes gourmet</h3><p>Os pacotinhos gourmet do balcão, em sabores como Churros e Ninho.</p><a data-btn class="lk" href="https://wa.me/5596981454045?text=Oi%2C%20Tatay%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Pacotes%20gourmet.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+
+ </div>
+</div></section>
+
+<section class="loja esc"><div class="w"><div class="g2">
+ <div data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Balcão e prateleiras da Tatay" loading="lazy"></div></div>
+ <div data-entra="sobe"><span class="lab">A casa</span><h2>Sacolas vinho e caixas de presente</h2><p>Na loja, as prateleiras guardam sacolas e caixas da marca, e no balcão ficam os pacotes gourmet e os doces do dia. Na Avenida Mendonça Furtado, 1067, no Centro.</p></div>
+</div></div></section>
+
+<div class="frase"><div class="w"><p data-palavras>Cada doce sai da cozinha pensado para ir à mesa ou virar presente.</p></div></div>
+
+<section class="gal"><div class="w">
+ <span class="lab">De perto</span><h2>Os detalhes</h2>
+ <div class="gg">
+  <div data-entra="foto"><div class="pic"><img src="img/g-pano.jpg" alt="Brownie com recheio e pano verde" loading="lazy"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/g-borda.jpg" alt="Borda da quiche e a marca Tatay" loading="lazy"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/g-farelo.jpg" alt="Copo de morango com lascas crocantes no prato" loading="lazy"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/g-flores.jpg" alt="Flores rosadas ao lado do suporte de bambu" loading="lazy"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/g-bolo2.jpg" alt="Bolo piscina com morangos" loading="lazy"></div></div>
+ </div>
+</div></section>
+
+<section class="dep esc"><div class="w">
+ <span class="lab">No Google</span><h2>Quem deu 5 estrelas</h2>
+ <blockquote><div class="st">★★★★★</div><q>Lugar super confortável! Recomendável para quem deseja um lugar para colocar as conversas em dia. O pão de queijo estava delicioso! No ponto! Ainda lhe dão uma porção de molho de queijo e doce de leite. A decoração é ótima para tirar fotos e o pedido não demorou.</q><cite>Augusto M., no Google</cite></blockquote>
+</div></section>
+
+<section class="ped" id="pedido"><div class="w"><div class="g2">
+ <div><span class="lab">Monte o pedido</span><h2>Escolha e mande no WhatsApp</h2><p>Marque o que você quer e a mensagem se escreve sozinha.</p></div>
+ <form data-pedido="5596981454045" data-oi="Oi, Tatay! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor e como faço para retirar?">
+  <fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="brownie recheado" checked>Brownie recheado</label><label><input type="checkbox" value="copo de morango">Copo de morango</label><label><input type="checkbox" value="bolo piscina de morango">Bolo Piscina de Morango</label><label><input type="checkbox" value="quiche">Quiche</label><label><input type="checkbox" value="cones de doce">Cones de doce</label><label><input type="checkbox" value="pacotes gourmet">Pacotes gourmet</label></fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Tatay! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="bt v" href="https://wa.me/5596981454045" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></div></section>
+
+<section class="duv" style="padding-top:0"><div class="w">
+ <span class="lab">Dúvidas</span><h2>Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Pelo botão do site: você marca o que quer e a mensagem vai pronta para o WhatsApp da Tatay.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+ <details><summary>Qual o horário?</summary><p>De segunda a sábado, das 12h30 às 20h. Domingo, das 13h30 às 19h.</p></details>
+ <details><summary>Dá para ir até a loja?</summary><p>Dá sim: Av. Mendonça Furtado, 1067, Centro, Macapá.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+</div></section>
+
+<section class="hor esc"><div class="w"><div class="g2">
+ <div><span class="lab">Horário e endereço</span><h2>Venha à Tatay</h2>
+  <address>Av. Mendonça Furtado, 1067 · Centro<br>Macapá, Amapá · CEP 68900-060</address>
+  <a data-btn class="bt" href="https://wa.me/5596981454045?text=Oi%2C%20Tatay%21%20Vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+ <div class="hr"><div><span>Segunda a sábado</span><span>12h30 – 20h</span></div><div><span>Domingo</span><span>13h30 – 19h</span></div></div>
+</div></div></section>
+
+<footer>Tatay Confeitaria · Doces gourmet · Macapá, AP</footer>
+<a data-btn class="bt fix" href="https://wa.me/5596981454045?text=Oi%2C%20Tatay%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>(function(){var f=document.querySelector('.fix');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})();</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
